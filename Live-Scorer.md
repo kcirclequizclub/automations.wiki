@@ -19,7 +19,7 @@ Welcome to the wiki for K-Circle's Live Scorer.
 * The scores are saved even if you end the slideshow. The only way to lose the scores is to hit the reset button. If you want to reset scores after every round, every question, etc. just copy the Reset button from Slide 2 and paste it wherever needed. 
 * You can change the team names in the scoreboard. To do so, make the changes to the team names in Slide 2, and in Slideshow mode, click the SYNC TEAM NAMES button to update across the entire presentation.
 
-#Troubleshooting
+# Troubleshooting
 ## I added new slides after clicking Validate
 * The Live Scorer needs a group named Scoreboard on every slide, and cannot run without the same. The Validate button adds a hidden Scoreboard group to every slide that does not have it. Adding the scoreboard into a slide after clicking Validate means you have two groups, which breaks the scoreboard.
 * For existing slides: The only change you need to make is that you cannot add the scoreboard to your existing slides anymore, as there would be 2 scoreboards in a slide. Open up Selection Pane (Editing > Select > Selection Pane) and instead, unhide the existing Scoreboard.
